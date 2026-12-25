@@ -180,7 +180,7 @@
       <div class="scene">
         <div class="copy">
           <h2 id="library-title" lang="en">Every take in one place.</h2>
-          <p>ライブラリごとに素材を分け、その中をフォルダで整理します。一覧は、作品の縦横比のまま敷き詰めるか、揃った枠に並べるかを選べます。カードには名前、長さ、ファイルの大きさ、Rating、review の状態など、見たい項目だけを出せます。</p>
+          <p>ライブラリごとに素材を分け、その中をフォルダで整理します。一覧は、作品の縦横比のまま敷き詰めるか、揃った枠に並べるかを選べます。カードには名前、長さ、ファイルの大きさ、Rating、コメントの数など、見たい項目だけを出せます。レビューの状態もカードに出ます。</p>
           <ul class="facts-list">
             <li><strong>ドラッグ&amp;ドロップで整理</strong>。パソコンでは、カードをフォルダへ移し、別のライブラリへはダウンロードせずにコピーできます。</li>
             <li><strong>同じファイルは一つだけ保管</strong>。コピーや複製で素材を組み直しても、保管する容量は増えません。</li>
@@ -189,7 +189,7 @@
           </ul>
         </div>
         <figure class="bleed-right">
-          <img class="screen" src="images/library-grid.webp" width="1800" height="1125" alt="すべてのアセットの一覧。宇宙の写真、美術館の絵画と版画、記録映画のカードが、作品の縦横比のまま敷き詰められ、カードに review の状態が出ている。左のサイドバーにライブラリ、コレクション、SmartBin が並ぶ。" loading="lazy">
+          <img class="screen" src="images/library-grid.webp" width="1800" height="1125" alt="すべてのアセットの一覧。宇宙の写真、美術館の絵画と版画、記録映画のカードが、作品の縦横比のまま敷き詰められ、カードにレビューの状態が出ている。左のサイドバーにライブラリ、コレクション、SmartBin が並ぶ。" loading="lazy">
         </figure>
       </div>
     </section>
@@ -197,7 +197,7 @@
     <section id="analysis" aria-labelledby="analysis-title">
       <div class="scene flip">
         <figure class="bleed-left">
-          <img class="screen" src="images/detail-image.webp" width="1800" height="1575" alt="北斎の版画の詳細の画面。大きな画像の右の欄に、Container、Resolution、色の情報などの項目と、waves、mount fuji、boat などの自動タグが並ぶ。上に review の状態と Rating がある。" loading="lazy">
+          <img class="screen" src="images/detail-image.webp" width="1800" height="1575" alt="北斎の版画の詳細の画面。大きな画像の右の欄に、Container、Resolution、色の情報などの項目と、waves、mount fuji、boat などの自動タグが並ぶ。上にレビューの状態と Rating がある。" loading="lazy">
         </figure>
         <div class="copy">
           <h2 id="analysis-title" lang="en">It reads every frame for you.</h2>
@@ -218,7 +218,7 @@
         <div class="copy">
           <h2 id="search-title" lang="en">Search the way you remember.</h2>
           <p>探したい様子を文章で書くと、言い回しが違っても、意味の近い画像と動画のカットが見つかります。手元の画像や、filmstrip の中の画像とカットを手掛かりに、見た目の似た物も探せます。</p>
-          <p>結果には近さを 0 から 1 の点数で示し、閾値を決めると、それより近い物だけが残ります (決めない時は 0.5)。動画は一本を一件として並び、当たったカットの位置から再生できます。</p>
+          <p>結果には近さを 0 から 1 の点数で示し、しきい値を決めると、その点数以上の物だけが残ります (決めない時は 0.5)。動画は一本を一件として並び、当たったカットの位置から再生できます。</p>
           <p>自動タグ、Rating、形式、解像度、長さなどの絞り込みは、一覧にも検索の結果にも重ねて使え、条件を変えたそばから結果に効きます。</p>
         </div>
         <figure class="bleed-right stack">
@@ -230,6 +230,25 @@
         <img class="screen" src="images/filters.webp" width="1800" height="1125" alt="自動タグの sky と cloud で絞り込んだ一覧。一覧の上に二つの条件の chip があり、空と雲が写った写真、絵画、映画の 14 件が並ぶ。" loading="lazy">
         <figcaption>自動タグの sky と cloud で絞り込んだ一覧。選んだ条件は一覧の上に並び、一つずつ外せます。</figcaption>
       </figure>
+      <div class="scene wide">
+        <div class="copy">
+          <h3 lang="en">Fields your team decides.</h3>
+          <p>案件、使用期限、使ってよい媒体。素材を選ぶ時の条件は、チームごとに違います。Administrator が項目を足すと、どのライブラリのアセットにも同じ欄ができ、入れた値で一覧と検索の結果を絞り込めます。値がまだ入っていない素材だけを出して、埋めていくこともできます。</p>
+          <p>撮影者、著作権表示、撮影した日のように、ファイルにもともと埋め込まれている値は、決めておいた項目へ自動で入ります。打ち直す手間が減り、手で入れた値は上書きしません。</p>
+        </div>
+        <div>
+          <table class="access">
+            <caption>足す項目の例 (名前、型、選択肢は Administrator が決めます)</caption>
+            <tbody>
+              <tr><th scope="row">案件</th><td>一つを選ぶ。案件の名前を選択肢に並べ、案件ごとに素材を出す</td></tr>
+              <tr><th scope="row">使用期限</th><td>日付。今月で使えなくなる素材を、日付の範囲で探す</td></tr>
+              <tr><th scope="row">媒体</th><td>複数を選ぶ。Web、店頭、屋外広告など、使ってよい先で絞り込む</td></tr>
+              <tr><th scope="row">出演者の許諾</th><td>はい・いいえ。許諾の取れた素材だけを残す</td></tr>
+              <tr><th scope="row">撮影者</th><td>文字。ファイルに埋め込まれた「作成者」を自動で入れる</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </section>
 
     <section id="speech" aria-labelledby="speech-title">
@@ -251,7 +270,9 @@
         <div class="copy">
           <h2 id="review-title" lang="en">Review on the timeline.</h2>
           <p>動画の一つの時刻や、開始から終了までの範囲にコメントを書き、返信し、解決済みにできます。範囲を付けたコメントを選ぶと、その範囲だけを再生します。コメントは、社内だけの内部向けと、共有の相手にも見せる公開向けに分けられます。</p>
-          <p>アセットごとに review の状態 (In Progress、Needs Review、Needs Changes、Approved) を付け、一覧のカードで見て、状態で絞り込めます。</p>
+          <p>バージョンごとにレビューの状態 (In Progress、Needs Review、Needs Changes、Approved) を付け、一覧のカードで見て、状態で絞り込めます。</p>
+          <h3 lang="en">Draw on the frame.</h3>
+          <p>直してほしい場所は、画像や動画のコマに、手書きの線、矢印、四角で直接描き込めます。描き込みのあるコメントを選ぶと、動画は描いたコマで止まり、描き込みが同じ場所に重なって出ます。コメントを許した共有の相手も描き込めるので、「右上の、あの辺り」を言葉で探し合わずに済みます。</p>
         </div>
         <figure class="bleed-right">
           <img class="screen" src="images/comments.webp" width="1800" height="1125" alt="1969 年の記録映画の詳細の画面。右の「コメント」のタブに、二人の利用者のコメントが、範囲の時刻、内部向けの表示とともに並び、プレイヤーの下の時間軸にコメントの範囲の帯がある。" loading="lazy">
@@ -283,6 +304,17 @@
             <li><strong>オリジナルを階層のまま</strong>。ダウンロードの共有リンクでは、オリジナルのファイルを、フォルダの階層のまま受け手に渡します。</li>
           </ul>
         </div>
+      </div>
+      <div class="scene wide">
+        <div class="copy">
+          <h3 lang="en">Before it goes public.</h3>
+          <p>発表前の映像や、まだ決まっていない案を社外に見せる時は、見せ始める日時と、出どころを画面に重ねるかどうかを、リンクごとに決められます。</p>
+        </div>
+        <ul class="facts-list">
+          <li><strong>開始の日時</strong>。発表の日時に合わせておけば、リンクを先に送れます。それより前に開いた相手には、リンクの名前と、見られるようになる日時だけを示します。</li>
+          <li><strong>ウォーターマーク</strong>。プレビューだけを見せるリンクでは、決めた文字、リンク名、発行した人、開いた日時を画面に重ねられます。画面を撮られても、どのリンクで見せた物かが写ります。</li>
+          <li><strong>開いた回数</strong>。共有リンクごとに、開かれた回数とダウンロードされた回数を、期間を決めて見られます。相手に催促する前に、リンクが開かれたかを確かめられます。</li>
+        </ul>
       </div>
       <div class="scene wide">
         <div class="copy">
@@ -330,12 +362,17 @@
             <caption>ライブラリごとのアクセスレベル (下の行ほど、できることが増えます)</caption>
             <tbody>
               <tr><th scope="row">View Only</th><td>見る、探す、コメントを読む</td></tr>
-              <tr><th scope="row">Comment Only</th><td>コメントを書く、返信する、review の状態を変える</td></tr>
+              <tr><th scope="row">Comment Only</th><td>コメントを書く、返信する、レビューの状態を変える</td></tr>
               <tr><th scope="row">Edit</th><td>アセットとフォルダの追加、変更、削除、ごみ箱から戻す</td></tr>
               <tr><th scope="row">Edit &amp; Share</th><td>オリジナルのダウンロード、共有リンクの発行</td></tr>
-              <tr><th scope="row">Full Access</th><td>ライブラリの名前の変更、招待とアクセスレベルの管理</td></tr>
+              <tr><th scope="row">Full Access</th><td>ライブラリの名前の変更、招待とアクセスレベルの管理、変更の履歴と利用の回数の確認</td></tr>
             </tbody>
           </table>
+          <div class="copy wide">
+            <h3 lang="en">Who changed what, and when.</h3>
+            <p>Approved だった動画が、いつの間にか Needs Changes になっている。そんな時は変更の履歴を開くと、誰が、いつ、何を変えたかを、変える前と後の値で確かめられます。アセット、フォルダ、共有リンク、アクセスレベルなどの変更が新しい順に並び、期間、対象、行った人で絞り込めます。</p>
+            <p>履歴を書き換える操作や、選んで消す操作は、Administrator にもありません。自分が行った操作の履歴は、誰でも読めます。</p>
+          </div>
         </div>
       </div>
     </section>
@@ -357,6 +394,8 @@
         <h2 id="api-title" lang="en">Ready to work with your AI assistant.</h2>
         <p>アップロード、整理、検索、説明の書き直し、共有、コメントまで、画面でできる操作はすべて REST API で呼び出せます。API の仕様は、AI が読める形で filmstrip 自身が公開しています。</p>
         <p>AI に渡す API key は、作った本人の権限の範囲でしか動きません。期限は既定で 1 年とし、変えることも、期限なしにすることもできます。説明の欄には、最後に書き換えた人と、画面からか API key からかが残るので、人が書いた説明を AI が直し、AI が書いた説明を人が直す使い方ができます。</p>
+        <h3 lang="en">Keep your other tools posted.</h3>
+        <p>素材が増えた、レビューの状態が変わった、コメントが付いた。ライブラリで起きたことのうち選んだ種類を、filmstrip が外の自動化サービスへ知らせます。承認された素材を一覧表に書き足す、担当者へ連絡するといった続きの作業を、自動化サービスの側で組み立てられます。</p>
       </div>
     </section>
 
